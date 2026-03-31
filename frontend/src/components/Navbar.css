@@ -1,0 +1,65 @@
+/* 🔥 BIG PREMIUM NAVBAR */
+.navbar {
+  height: 85px;                 /* BIG */
+  background: #d84e55;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+/* Center content */
+.nav-container {
+  width: 92%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  transform: translateY(-2px);
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+  background: white;
+  color: #d84e55 !important;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* LOGOUT */
+.logout-btn {
+  background: white;
+  color: #d84e55;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}

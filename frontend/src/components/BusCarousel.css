@@ -1,0 +1,112 @@
+.carousel-wrapper{
+  width:92%;
+  margin:70px auto;
+}
+
+.offer-title{
+  font-size:28px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+/* container */
+.carousel-container{
+  position:relative;
+}
+
+/* scrolling area */
+.carousel{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  padding:10px 5px;
+}
+
+.carousel::-webkit-scrollbar{
+  display:none;
+}
+
+/* CARD */
+.offer-card{
+  min-width:300px;
+  padding:20px;
+  border-radius:18px;
+  flex-shrink:0;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+  transition:.3s;
+}
+
+.offer-card:hover{
+  transform:translateY(-6px);
+}
+
+/* bus badge */
+.bus-tag{
+  background:#444;
+  color:white;
+  padding:4px 10px;
+  border-radius:8px;
+  font-size:12px;
+}
+
+/* title */
+.offer-card h3{
+  margin:12px 0;
+  font-size:18px;
+}
+
+/* valid */
+.valid{
+  color:#666;
+  font-size:14px;
+}
+
+/* bottom */
+.card-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:18px;
+}
+
+.card-bottom img{
+  height:60px;
+  object-fit:contain;
+}
+
+/* code button */
+.code{
+  border:none;
+  background:white;
+  padding:8px 14px;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* arrows */
+.arrow{
+  position:absolute;
+  top:40%;
+  transform:translateY(-50%);
+  border:none;
+  background:white;
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  cursor:pointer;
+  font-size:20px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.left{
+  left:-20px;
+}
+
+.right{
+  right:-20px;
+}

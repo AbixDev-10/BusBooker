@@ -1,0 +1,56 @@
+.seat-page {
+  min-height: 100vh;
+  background: #bcecf5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+.seat-card {
+  background: #fff;
+  width: 420px;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.seat-title {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #222;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.lock-time {
+  color: #2e7d32;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.seat-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.continue-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background: #c62828;
+}

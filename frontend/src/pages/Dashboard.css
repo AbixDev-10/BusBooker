@@ -1,0 +1,98 @@
+/* Full page */
+.page {
+  min-height: 100vh;
+  padding: 40px 60px;
+  background: #f0f4f8;
+  font-family: "Arial", sans-serif;
+}
+
+/* Page title */
+.page h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Error message */
+.error {
+  color: #ff4d4f;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Card container */
+.card {
+  background: #ffffff;
+  padding: 20px 25px;
+  margin: 15px auto;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.6s ease;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  background: #fefefe;
+}
+
+/* Card text */
+.card p {
+  font-size: 16px;
+  margin: 6px 0;
+  color: #444;
+  font-weight: 500;
+}
+
+/* Cancel button */
+.btn-danger {
+  background-color: #d84e55;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #b63c42;
+  transform: translateY(-2px);
+}
+
+/* Empty state */
+.page p {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* ================= SCROLL-UP ANIMATION ================= */
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .page {
+    padding: 20px 30px;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 18px 20px;
+  }
+}

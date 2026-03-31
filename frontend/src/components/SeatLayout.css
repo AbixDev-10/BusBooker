@@ -1,0 +1,34 @@
+.seat-grid{
+display:grid;
+grid-template-columns: repeat(4, 50px);
+gap:12px 20px;
+justify-content:center;
+margin-top:20px;
+}
+
+.seat{
+width:45px;
+height:45px;
+border-radius:6px;
+border:1px solid #aaa;
+background:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.seat.selected{
+background:#7c4dff;
+color:white;
+}
+
+.seat.booked{
+background:#e53935;
+color:white;
+cursor:not-allowed;
+}
+
+.seat.locked{
+background:#ffa726;
+color:white;
+cursor:not-allowed;
+}

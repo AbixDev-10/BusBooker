@@ -1,0 +1,42 @@
+/* Full page background */
+.buslist-page {
+  min-height: 100vh;
+  padding: 40px 60px;
+  background: #bcecf5;
+}
+
+/* Page title */
+.buslist-title {
+  text-align: center;
+  color: #5e5b5b;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Grid layout */
+.bus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Loading / error text */
+.status-text {
+  color: #fff;
+  text-align: center;
+  font-size: 18px;
+}
+/* ================= SCROLL ANIMATION ================= */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.6s ease;
+}
+
+.scroll-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}

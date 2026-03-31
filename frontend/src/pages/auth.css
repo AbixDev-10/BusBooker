@@ -1,0 +1,112 @@
+/* DARK BACKDROP */
+.auth-overlay{
+  height:100vh;
+  width:100%;
+  background:rgba(0,0,0,0.65);
+  position:fixed;
+  top:0;
+  left:0;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  z-index:999;
+}
+
+/* MODAL */
+.auth-modal{
+  width:420px;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  position:relative;
+  text-align:center;
+
+  box-shadow:0 30px 80px rgba(0,0,0,0.35);
+  animation:popup .25s ease;
+}
+
+@keyframes popup{
+  from{
+    transform:scale(.85);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* CLOSE BUTTON (Perfect Circle) */
+.close-btn{
+  position:absolute;
+  top:15px;
+  right:15px;
+
+  width:38px;
+  height:38px;
+
+  border-radius:50%;
+  border:none;
+
+  background:#d84e55;
+  color:white;
+
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* TITLE */
+.auth-subtitle{
+  color:#777;
+  margin-bottom:20px;
+}
+
+/* FORM */
+.auth-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* INPUT */
+.auth-form input{
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:15px;
+}
+
+.auth-form input:focus{
+  outline:none;
+  border-color:#d84e55;
+}
+
+/* BUTTON */
+.auth-btn{
+  background:#d84e55;
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.auth-btn:hover{
+  background:#b93c43;
+}
+
+/* ERROR */
+.error{
+  color:red;
+  margin-bottom:10px;
+}
+
+/* SWITCH TEXT */
+.switch-auth{
+  margin-top:15px;
+}
